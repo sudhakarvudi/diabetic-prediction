@@ -48,6 +48,10 @@ diabetes-prediction/
 ## ⚙️ Installation
 
 ```bash
+git clone https://diabetic-prediction-p44c.onrender.com/
+cd diabetes-prediction
+pip install -r requirements.txt
+python app.py
 
 cd diabetes-prediction
 pip install -r requirements.txt
@@ -56,7 +60,9 @@ python app.py
 
 Open in browser:
 ```
-https://diabetic-prediction-p44c.onrender.com/
+http://127.0.0.1:5000
+```
+
 ---
 
 ## 📚 Learning Outcomes
